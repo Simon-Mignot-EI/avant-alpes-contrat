@@ -482,7 +482,7 @@ La « cessation effective et de bonne foi » suppose l'absence de poursuite, mê
 
 ### Article 35 — Extinction progressive après sept ans
 
-Si, à l'issue d'un délai de **sept (7) années** à compter de la mise en service d'une Fonctionnalité, son plafond de remboursement n'a pas été intégralement atteint, le solde restant dû au titre de cette Fonctionnalité bascule automatiquement en extinction progressive, à raison de **un vingt-quatrième (1/24)** du solde résiduel par mois calendaire, jusqu'à épuisement complet.
+Si, à l'issue d'un délai de **sept (7) années** à compter de la mise en service d'une Fonctionnalité, son plafond de remboursement n'a pas été intégralement atteint, le solde restant dû au titre de cette Fonctionnalité bascule automatiquement en extinction progressive, à raison de **un vingt-quatrième (1/24)** du solde tel que constaté à la date de bascule en extinction progressive, par mois calendaire, jusqu'à épuisement complet.
 
 Durant cette période d'extinction progressive, la redevance additionnelle applicable au Chiffre d'affaires du Mois concerné continue d'être due dans les mêmes conditions, mais le solde résiduel se réduit mécaniquement chaque mois du montant mensuel d'extinction, qu'un Chiffre d'affaires ait été encaissé ou non. La Fonctionnalité est réputée intégralement soldée à l'échéance des vingt-quatre (24) mois d'extinction progressive.
 
