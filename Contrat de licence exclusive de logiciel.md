@@ -310,7 +310,7 @@ En complément des redevances prévues aux articles précédents, le Concessionn
 
 ### Article 20 — Modalités de versement
 
-**20.1 — Périodicité trimestrielle.** Les redevances dues au titre des articles précédents et les frais d'infrastructure sont versés par le Concessionnaire au Concédant sur une base **trimestrielle**, au plus tard trente (30) jours après la clôture du Trimestre concerné, par virement bancaire sur le compte communiqué par le Concédant.
+**20.1 — Périodicité trimestrielle.** Les redevances dues au titre des articles précédents et les frais d'infrastructure sont versés par le Concessionnaire au Concédant sur une base **trimestrielle**, au plus tard trente (30) jours à compter de la réception de la facture émise par le Concédant conformément à l'[[#Article 24 — État des encaissements, calcul et facturation|Article 24]], par virement bancaire sur le compte communiqué par le Concédant.
 
 **20.2 — Intérêt de retard.** En cas de retard de paiement non régularisé dans un délai de quinze (15) jours à compter d'une mise en demeure adressée par le Concédant au Concessionnaire, sont dus de plein droit : une indemnité forfaitaire pour frais de recouvrement de quarante euros (40 €) par facture en retard, ainsi qu'un intérêt de retard calculé au taux d'intérêt légal majoré de cinq points.
 
