@@ -34,7 +34,7 @@ last_update: 2026-04-23
 	- [[#Article 14 — Redevance de base permanente]]
 	- [[#Article 15 — Redevance additionnelle par fonctionnalité]]
 	- [[#Article 16 — Plafonnement mensuel global]]
-	- [[#Article 17 — Plancher annuel à compter du vingt-quatrième mois]]
+	- [[#Article 17 — Plancher annuel à compter du vingt-cinquième mois]]
 	- [[#Article 18 — Grille des coefficients]]
 	- [[#Article 19 — Frais d'infrastructure]]
 	- [[#Article 20 — Modalités de versement]]
@@ -279,7 +279,7 @@ En cas d'atteinte de ce plafond, la redevance de base est servie en priorité et
 
 Les frais d'infrastructure prévus à l'[[#Article 19 — Frais d'infrastructure|Article 19]] ne sont pas inclus dans ce plafonnement et s'y ajoutent.
 
-### Article 17 — Plancher annuel à compter du vingt-quatrième mois
+### Article 17 — Plancher annuel à compter du vingt-cinquième mois
 
 À compter du **premier jour du vingt-cinquième mois** suivant la mise en service commerciale de l'Application, le montant cumulé de la redevance de base versée au Concédant sur toute période de douze mois glissants ne pourra être inférieur à **trois cents euros hors taxes (300 € HT)**.
 
