@@ -122,6 +122,8 @@ Aux fins du présent contrat, les termes employés avec une majuscule initiale o
 
 « **Mise en service d'une Fonctionnalité** » désigne le premier jour du mois calendaire suivant le déploiement effectif en production de ladite Fonctionnalité.
 
+« **Mise en service commerciale de l'Application** » désigne la date du premier jour calendaire à partir duquel l'Application a été effectivement publiée et accessible au téléchargement sur l'une au moins des plateformes de distribution (*Apple App Store* ou *Google Play*) et a donné lieu à au moins un encaissement commercial au titre de l'exploitation. Cette date est arrêtée d'un commun accord entre les Parties et consignée dans un procès-verbal ou dans l'[[Annexe 4 - Catalogue initial des fonctionnalités|Annexe 4]] au jour de la signature.
+
 « **Utilisateur actif** » désigne toute personne physique ou morale titulaire, au dernier jour du Mois concerné, d'un abonnement payant en cours de validité au service de l'Application, ou ayant effectué au cours des trente (30) jours précédents une action caractérisée d'usage commercial de l'Application.
 
 ### Article 2 — Objet du contrat
