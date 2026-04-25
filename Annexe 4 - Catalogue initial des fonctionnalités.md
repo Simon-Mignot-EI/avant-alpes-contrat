@@ -44,7 +44,7 @@ Sont couvertes par la seule redevance de base, sans donner lieu à commande indi
 
 ## 4. Tenue à jour du catalogue
 
-Le présent catalogue fait l'objet d'une tenue à jour conjointe par les Parties. Chaque nouvelle commande de fonctionnalité donne lieu à un avenant simple, signé par les Parties, venant compléter le tableau figurant au paragraphe 2. Chaque clôture d'une fonctionnalité (atteinte du plafond de remboursement ou extinction par cessation honnête ou par extinction progressive) est également consignée au tableau, avec mention de la date et du motif de clôture.
+Le présent catalogue fait l'objet d'une tenue à jour conjointe par les Parties. Chaque nouvelle commande de fonctionnalité donne lieu à un avenant simple, signé par les Parties, venant compléter le tableau figurant au paragraphe 2. Chaque clôture d'une fonctionnalité (atteinte du plafond de remboursement ou extinction par cessation de bonne foi ou par extinction progressive) est également consignée au tableau, avec mention de la date et du motif de clôture.
 
 Un récapitulatif des fonctionnalités et de leur statut est annexé à chaque facture trimestrielle émise par le Concédant dans le cadre de l'article 24 du contrat de licence, ce qui tient lieu de tenue continue du catalogue entre deux avenants formels.
 

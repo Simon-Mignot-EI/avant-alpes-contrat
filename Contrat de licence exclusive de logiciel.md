@@ -54,7 +54,7 @@ last_update: 2026-04-23
 	- [[#Article 31 — Résiliation pour faute]]
 	- [[#Article 32 — Résiliation de plein droit]]
 	- [[#Article 33 — Cessation définitive du Concédant]]
-	- [[#Article 34 — Cessation honnête et sort des soldes]]
+	- [[#Article 34 — Cessation de bonne foi et sort des soldes]]
 	- [[#Article 35 — Extinction progressive après sept ans]]
 	- [[#Article 36 — Retrait des binaires et continuité d'exploitation]]
 - [[#Titre VII — Dispositions générales]]
@@ -217,7 +217,7 @@ La violation de l'une quelconque de ces interdictions constitue un manquement gr
 **12.3 — Conditions d'exercice.** L'exercice du droit d'option est subordonné à la réunion cumulative des conditions suivantes :
 
 - demande écrite formelle du Concessionnaire adressée au Concédant (ou à ses ayants droit, successeurs ou liquidateur), notifiée par lettre recommandée avec accusé de réception ou par tout autre moyen équivalent accepté par les Parties, précisant la date souhaitée de prise d'effet du transfert ;
-- **remboursement intégral, au plafond de remboursement et par versement effectif, de l'ensemble des Fonctionnalités en financement différé existantes à la date de la demande** ; les soldes éteints par l'option de cessation honnête ou par l'extinction progressive après sept ans ne sont pas réputés remboursés au sens du présent alinéa ;
+- **remboursement intégral, au plafond de remboursement et par versement effectif, de l'ensemble des Fonctionnalités en financement différé existantes à la date de la demande** ; les soldes éteints par l'option de cessation de bonne foi ou par l'extinction progressive après sept ans ne sont pas réputés remboursés au sens du présent alinéa ;
 - régularisation intégrale de toute redevance, de tout frais d'infrastructure ou de toute autre somme due au Concédant à la date de la demande.
 
 **12.4 — Absence d'indemnité complémentaire.** La cession intervenant aux termes du présent article est consentie **sans indemnité spécifique** au-delà des redevances, remboursements de fonctionnalités et frais d'infrastructure déjà perçus par le Concédant à la date de l'exercice. Les Parties pourront, d'un commun accord au moment de l'exercice, convenir d'une indemnité complémentaire reflétant les circonstances particulières de la cession ; à défaut d'accord, la cession est réalisée sans indemnité complémentaire et le droit d'option reste exerçable aux conditions du présent article.
@@ -472,13 +472,13 @@ La cessation définitive du Concédant fait l'objet des stipulations particuliè
 
 À défaut d'exercice effectif du droit d'option dans un délai de six (6) mois à compter de la notification par les ayants droit, successeurs ou liquidateur au Concessionnaire de la cessation définitive subie, le contrat est résilié de plein droit à cette échéance.
 
-### Article 34 — Cessation honnête et sort des soldes
+### Article 34 — Cessation de bonne foi et sort des soldes
 
-Chaque Fonctionnalité en financement différé peut être assortie, à sa commande et au choix du Concessionnaire, de l'**option cessation honnête**. Lorsque cette option est activée, moyennant le supplément de coefficient prévu à l'[[Annexe 3 - Grille des coefficients et formule|Annexe 3]], le solde non amorti de la Fonctionnalité s'éteint de plein droit en cas de cessation effective et de bonne foi de l'activité du Concessionnaire, et ne peut plus être réclamé par le Concédant.
+Chaque Fonctionnalité en financement différé peut être assortie, à sa commande et au choix du Concessionnaire, de l'**option cessation de bonne foi**. Lorsque cette option est activée, moyennant le supplément de coefficient prévu à l'[[Annexe 3 - Grille des coefficients et formule|Annexe 3]], le solde non amorti de la Fonctionnalité s'éteint de plein droit en cas de cessation effective et de bonne foi de l'activité du Concessionnaire, et ne peut plus être réclamé par le Concédant.
 
-Par dérogation au paragraphe précédent, l'option cessation honnête est **incluse d'office**, sans ajout de coefficient supplémentaire, pour toute Fonctionnalité dont le coût devisé est strictement inférieur à **mille euros hors taxes (1 000 € HT)**.
+Par dérogation au paragraphe précédent, l'option cessation de bonne foi est **incluse d'office**, sans ajout de coefficient supplémentaire, pour toute Fonctionnalité dont le coût devisé est strictement inférieur à **mille euros hors taxes (1 000 € HT)**.
 
-Pour les Fonctionnalités n'ayant pas activé l'option cessation honnête, le solde non amorti à la date de cessation constitue une créance chirographaire du Concédant, qui s'inscrit à la procédure collective éventuellement ouverte ou qui est recouvrable par les voies de droit commun.
+Pour les Fonctionnalités n'ayant pas activé l'option cessation de bonne foi, le solde non amorti à la date de cessation constitue une créance chirographaire du Concédant, qui s'inscrit à la procédure collective éventuellement ouverte ou qui est recouvrable par les voies de droit commun.
 
 La « cessation effective et de bonne foi » suppose l'absence de poursuite, même sous une autre forme, de l'activité d'exploitation de l'Application ou d'une application directement concurrente par le Concessionnaire ou par toute entité dans laquelle il détiendrait un intérêt substantiel.
 
@@ -488,7 +488,7 @@ Si, à l'issue d'un délai de **sept (7) années** à compter de la mise en serv
 
 Durant cette période d'extinction progressive, la redevance additionnelle applicable au Chiffre d'affaires du Mois concerné continue d'être due dans les mêmes conditions, mais le solde résiduel se réduit mécaniquement chaque mois du montant mensuel d'extinction, qu'un Chiffre d'affaires ait été encaissé ou non. La Fonctionnalité est réputée intégralement soldée à l'échéance des vingt-quatre (24) mois d'extinction progressive.
 
-Cette clause d'extinction progressive est indépendante de l'option cessation honnête prévue à l'[[#Article 34 — Cessation honnête et sort des soldes|Article 34]] et constitue un mécanisme automatique de clôture des Fonctionnalités les plus anciennes.
+Cette clause d'extinction progressive est indépendante de l'option cessation de bonne foi prévue à l'[[#Article 34 — Cessation de bonne foi et sort des soldes|Article 34]] et constitue un mécanisme automatique de clôture des Fonctionnalités les plus anciennes.
 
 ### Article 36 — Retrait des binaires et continuité d'exploitation
 

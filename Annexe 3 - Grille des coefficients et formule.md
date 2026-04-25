@@ -27,7 +27,7 @@ La méthode se déroule en quatre étapes successives.
 
 **Étape 3 — Traduction du score *T* en probabilité d'échec *p*** (comprise entre 5 % et 40 %), par une fonction affine décroissante bornée.
 
-**Étape 4 — Traduction de la probabilité *p* en coefficient** (somme d'une composante de base *x*, d'une composante d'option forfaitaire *y* et d'une composante d'option cessation honnête *z*), chacune déterminée par interpolation linéaire dans une grille de référence.
+**Étape 4 — Traduction de la probabilité *p* en coefficient** (somme d'une composante de base *x*, d'une composante d'option forfaitaire *y* et d'une composante d'option cessation de bonne foi *z*), chacune déterminée par interpolation linéaire dans une grille de référence.
 
 ## 3. Étape 1 — Calcul des sous-scores
 
@@ -121,9 +121,9 @@ Cette fonction affine décroissante bornée produit les correspondances de réf�
 
 ### 6.1 — Grille de référence
 
-Trois grilles de référence, figées au présent contrat, permettent de traduire la probabilité *p* en valeurs respectives des composantes *x* (base), *y* (supplément option forfaitaire) et *z* (supplément option cessation honnête).
+Trois grilles de référence, figées au présent contrat, permettent de traduire la probabilité *p* en valeurs respectives des composantes *x* (base), *y* (supplément option forfaitaire) et *z* (supplément option cessation de bonne foi).
 
-| Probabilité *p* | *x* (base) | *y* (option forfaitaire) | *z* (option cessation honnête) | Coefficient maximum (toutes options) |
+| Probabilité *p* | *x* (base) | *y* (option forfaitaire) | *z* (option cessation de bonne foi) | Coefficient maximum (toutes options) |
 | --------------- | ---------- | ------------------------ | ------------------------------ | ------------------------------------ |
 | 5 %             | 1,15       | + 0,10                   | + 0,05                         | 1,30                                 |
 | 15 %            | 1,30       | + 0,15                   | + 0,15                         | 1,60                                 |
@@ -142,9 +142,9 @@ Si *p* est égal à la valeur plancher (5 %) ou à la valeur plafond (40 %), la 
 
 ### 6.3 — Composition finale du coefficient
 
-Le Concessionnaire choisit, pour chaque Fonctionnalité indépendamment des autres, d'activer ou non l'option forfaitaire et l'option cessation honnête. Le coefficient final est la somme des composantes effectivement retenues :
+Le Concessionnaire choisit, pour chaque Fonctionnalité indépendamment des autres, d'activer ou non l'option forfaitaire et l'option cessation de bonne foi. Le coefficient final est la somme des composantes effectivement retenues :
 
-> **Coefficient = *x* + *y* (si option forfaitaire activée) + *z* (si option cessation honnête activée)**
+> **Coefficient = *x* + *y* (si option forfaitaire activée) + *z* (si option cessation de bonne foi activée)**
 
 ## 7. Formule du pourcentage additionnel
 
@@ -156,9 +156,9 @@ Le résultat est exprimé en pourcentage du Chiffre d'affaires, soit un demi-poi
 
 Lorsque l'option forfaitaire est activée pour une Fonctionnalité, le pourcentage additionnel applicable est, par exception à la formule ci-dessus, fixé forfaitairement à **un pour cent (1 %)** du Chiffre d'affaires, indépendamment du coût devisé de la Fonctionnalité.
 
-## 8. Inclusion d'office de l'option cessation honnête pour les petites fonctionnalités
+## 8. Inclusion d'office de l'option cessation de bonne foi pour les petites fonctionnalités
 
-Pour toute Fonctionnalité dont le coût devisé est strictement inférieur à **mille euros hors taxes (1 000 € HT)**, l'option cessation honnête est incluse d'office, sans application de la composante *z* supplémentaire au coefficient. Le coefficient est alors calculé sur la seule base de *x* (et, le cas échéant, de *y* si l'option forfaitaire a été retenue). Cette inclusion d'office reflète le constat que, sur les Fonctionnalités de faible montant, le coût et l'aléa d'un recouvrement éventuel du solde en cas de cessation sont disproportionnés par rapport à l'enjeu financier.
+Pour toute Fonctionnalité dont le coût devisé est strictement inférieur à **mille euros hors taxes (1 000 € HT)**, l'option cessation de bonne foi est incluse d'office, sans application de la composante *z* supplémentaire au coefficient. Le coefficient est alors calculé sur la seule base de *x* (et, le cas échéant, de *y* si l'option forfaitaire a été retenue). Cette inclusion d'office reflète le constat que, sur les Fonctionnalités de faible montant, le coût et l'aléa d'un recouvrement éventuel du solde en cas de cessation sont disproportionnés par rapport à l'enjeu financier.
 
 ## 9. Procédure contradictoire de détermination
 
@@ -197,7 +197,7 @@ Probabilité d'échec : 0,50 − 0,10 × 0,45 = 0,455, plafonnée à **40 %**.
 
 Coefficient de base *x* = 1,55 (valeur de référence à *p* = 40 %).
 
-Pour une Fonctionnalité devisée à 5 000 € HT avec l'option cessation honnête activée seule : coefficient = 1,55 + 0,30 = **1,85**. Plafond de remboursement = 5 000 × 1,85 = **9 250 € HT**. Pourcentage additionnel = 5 000 / 2 000 = **2,5 %**.
+Pour une Fonctionnalité devisée à 5 000 € HT avec l'option cessation de bonne foi activée seule : coefficient = 1,55 + 0,30 = **1,85**. Plafond de remboursement = 5 000 × 1,85 = **9 250 € HT**. Pourcentage additionnel = 5 000 / 2 000 = **2,5 %**.
 
 ### 10.2 — Traction légère, dix-huit mois plus tard
 
@@ -214,7 +214,7 @@ Score global : *T* = 0,40 × 20 + 0,30 × 50 + 0,20 × 60 + 0,10 × 60 = 8 + 15 
 
 Probabilité d'échec : 0,50 − 0,41 × 0,45 = 0,316, soit **31,6 %**. Par interpolation entre *p* = 25 % et *p* = 40 %, on obtient *x* ≈ 1,47.
 
-Pour une Fonctionnalité devisée à 5 000 € HT avec option cessation honnête seule : composante *z* interpolée ≈ 0,24. Coefficient ≈ 1,47 + 0,24 ≈ **1,71**. Plafond ≈ 5 000 × 1,71 = **8 550 € HT**. Pourcentage additionnel = 5 000 / 2 000 = **2,5 %**.
+Pour une Fonctionnalité devisée à 5 000 € HT avec option cessation de bonne foi seule : composante *z* interpolée ≈ 0,24. Coefficient ≈ 1,47 + 0,24 ≈ **1,71**. Plafond ≈ 5 000 × 1,71 = **8 550 € HT**. Pourcentage additionnel = 5 000 / 2 000 = **2,5 %**.
 
 ### 10.3 — Projet mature, trente-six mois plus tard
 
@@ -235,4 +235,4 @@ Pour une Fonctionnalité devisée à 10 000 € HT avec les deux options activé
 
 ## 11. Stabilité des paramètres
 
-Les valeurs numériques retenues au présent contrat (pondérations, seuils des sous-scores, bornes de la probabilité, grilles des composantes *x*, *y* et *z*, formule du pourcentage additionnel, seuil d'inclusion d'office de la cessation honnête) sont **figées** et ne peuvent être modifiées que par avenant écrit signé des deux Parties. Toute modification ultérieure ne s'applique qu'aux Fonctionnalités commandées postérieurement à la signature de l'avenant.
+Les valeurs numériques retenues au présent contrat (pondérations, seuils des sous-scores, bornes de la probabilité, grilles des composantes *x*, *y* et *z*, formule du pourcentage additionnel, seuil d'inclusion d'office de la cessation de bonne foi) sont **figées** et ne peuvent être modifiées que par avenant écrit signé des deux Parties. Toute modification ultérieure ne s'applique qu'aux Fonctionnalités commandées postérieurement à la signature de l'avenant.
