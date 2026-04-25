@@ -146,18 +146,15 @@ Le Concessionnaire choisit, pour chaque Fonctionnalité indépendamment des autr
 
 > **Coefficient = *x* + *y* (si option forfaitaire activée) + *z* (si option cessation honnête activée)**
 
-## 7. Grille tarifaire du pourcentage additionnel
+## 7. Formule du pourcentage additionnel
 
-À défaut d'activation de l'option forfaitaire, le pourcentage additionnel appliqué au Chiffre d'affaires pour le remboursement d'une Fonctionnalité est fixé selon la grille suivante, par lecture du palier strictement inférieur ou égal au coût devisé.
+À défaut d'activation de l'option forfaitaire, le pourcentage additionnel appliqué au Chiffre d'affaires pour le remboursement d'une Fonctionnalité est déterminé par la formule suivante :
 
-| Coût devisé de la Fonctionnalité | Pourcentage additionnel |
-|---|---|
-| Strictement inférieur à 3 000 € HT | 1 % |
-| Entre 3 000 € HT inclus et 7 000 € HT exclus | 2 % |
-| Entre 7 000 € HT inclus et 15 000 € HT exclus | 3 % |
-| Supérieur ou égal à 15 000 € HT | 4 % |
+> **Pourcentage additionnel = Coût devisé HT (en euros) / 2 000**
 
-Lorsque l'option forfaitaire est activée pour une Fonctionnalité, le pourcentage additionnel applicable est, par exception à la grille ci-dessus, fixé forfaitairement à **un pour cent (1 %)** du Chiffre d'affaires, indépendamment du coût devisé de la Fonctionnalité.
+Le résultat est exprimé en pourcentage du Chiffre d'affaires, soit un demi-point de pourcentage par tranche de mille euros hors taxes du coût devisé. À titre d'illustration : une Fonctionnalité devisée à 4 000 € HT donne un pourcentage additionnel de 2 % ; une Fonctionnalité devisée à 10 000 € HT donne un pourcentage additionnel de 5 %.
+
+Lorsque l'option forfaitaire est activée pour une Fonctionnalité, le pourcentage additionnel applicable est, par exception à la formule ci-dessus, fixé forfaitairement à **un pour cent (1 %)** du Chiffre d'affaires, indépendamment du coût devisé de la Fonctionnalité.
 
 ## 8. Inclusion d'office de l'option cessation honnête pour les petites fonctionnalités
 
@@ -200,7 +197,7 @@ Probabilité d'échec : 0,50 − 0,10 × 0,45 = 0,455, plafonnée à **40 %**.
 
 Coefficient de base *x* = 1,55 (valeur de référence à *p* = 40 %).
 
-Pour une Fonctionnalité devisée à 5 000 € HT avec l'option cessation honnête activée seule : coefficient = 1,55 + 0,30 = **1,85**. Plafond de remboursement = 5 000 × 1,85 = **9 250 € HT**. Pourcentage additionnel = 2 % (tranche 3 000 € – 7 000 €).
+Pour une Fonctionnalité devisée à 5 000 € HT avec l'option cessation honnête activée seule : coefficient = 1,55 + 0,30 = **1,85**. Plafond de remboursement = 5 000 × 1,85 = **9 250 € HT**. Pourcentage additionnel = 5 000 / 2 000 = **2,5 %**.
 
 ### 10.2 — Traction légère, dix-huit mois plus tard
 
@@ -217,7 +214,7 @@ Score global : *T* = 0,40 × 20 + 0,30 × 50 + 0,20 × 60 + 0,10 × 60 = 8 + 15 
 
 Probabilité d'échec : 0,50 − 0,41 × 0,45 = 0,316, soit **31,6 %**. Par interpolation entre *p* = 25 % et *p* = 40 %, on obtient *x* ≈ 1,47.
 
-Pour une Fonctionnalité devisée à 5 000 € HT avec option cessation honnête seule : composante *z* interpolée ≈ 0,24. Coefficient ≈ 1,47 + 0,24 ≈ **1,71**. Plafond ≈ 5 000 × 1,71 = **8 550 € HT**. Pourcentage additionnel = 2 %.
+Pour une Fonctionnalité devisée à 5 000 € HT avec option cessation honnête seule : composante *z* interpolée ≈ 0,24. Coefficient ≈ 1,47 + 0,24 ≈ **1,71**. Plafond ≈ 5 000 × 1,71 = **8 550 € HT**. Pourcentage additionnel = 5 000 / 2 000 = **2,5 %**.
 
 ### 10.3 — Projet mature, trente-six mois plus tard
 
@@ -238,4 +235,4 @@ Pour une Fonctionnalité devisée à 10 000 € HT avec les deux options activé
 
 ## 11. Stabilité des paramètres
 
-Les valeurs numériques retenues au présent contrat (pondérations, seuils des sous-scores, bornes de la probabilité, grilles des composantes *x*, *y* et *z*, grille du pourcentage additionnel, seuil d'inclusion d'office de la cessation honnête) sont **figées** et ne peuvent être modifiées que par avenant écrit signé des deux Parties. Toute modification ultérieure ne s'applique qu'aux Fonctionnalités commandées postérieurement à la signature de l'avenant.
+Les valeurs numériques retenues au présent contrat (pondérations, seuils des sous-scores, bornes de la probabilité, grilles des composantes *x*, *y* et *z*, formule du pourcentage additionnel, seuil d'inclusion d'office de la cessation honnête) sont **figées** et ne peuvent être modifiées que par avenant écrit signé des deux Parties. Toute modification ultérieure ne s'applique qu'aux Fonctionnalités commandées postérieurement à la signature de l'avenant.
