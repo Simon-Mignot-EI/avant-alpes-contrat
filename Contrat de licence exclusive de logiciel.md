@@ -34,7 +34,7 @@ last_update: 2026-04-23
 	- [[#Article 14 — Redevance de base permanente]]
 	- [[#Article 15 — Redevance additionnelle par fonctionnalité]]
 	- [[#Article 16 — Plafonnement mensuel global]]
-	- [[#Article 17 — Plancher annuel à compter du vingt-quatrième mois]]
+	- [[#Article 17 — Plancher annuel à compter du vingt-cinquième mois]]
 	- [[#Article 18 — Grille des coefficients]]
 	- [[#Article 19 — Frais d'infrastructure]]
 	- [[#Article 20 — Modalités de versement]]
@@ -54,7 +54,7 @@ last_update: 2026-04-23
 	- [[#Article 31 — Résiliation pour faute]]
 	- [[#Article 32 — Résiliation de plein droit]]
 	- [[#Article 33 — Cessation définitive du Concédant]]
-	- [[#Article 34 — Cessation honnête et sort des soldes]]
+	- [[#Article 34 — Cessation de bonne foi et sort des soldes]]
 	- [[#Article 35 — Extinction progressive après sept ans]]
 	- [[#Article 36 — Retrait des binaires et continuité d'exploitation]]
 - [[#Titre VII — Dispositions générales]]
@@ -121,6 +121,8 @@ Aux fins du présent contrat, les termes employés avec une majuscule initiale o
 « **Trimestre concerné** » désigne le trimestre civil (janvier-mars, avril-juin, juillet-septembre, octobre-décembre) au titre duquel les redevances sont calculées, facturées et réglées dans les conditions du [[#Article 20 — Modalités de versement|Article 20]].
 
 « **Mise en service d'une Fonctionnalité** » désigne le premier jour du mois calendaire suivant le déploiement effectif en production de ladite Fonctionnalité.
+
+« **Mise en service commerciale de l'Application** » désigne la date du premier jour calendaire à partir duquel l'Application a été effectivement publiée et accessible au téléchargement sur l'une au moins des plateformes de distribution (*Apple App Store* ou *Google Play*) et a donné lieu à au moins un encaissement commercial au titre de l'exploitation. Cette date est arrêtée d'un commun accord entre les Parties et consignée dans un procès-verbal ou dans l'[[Annexe 4 - Catalogue initial des fonctionnalités|Annexe 4]] au jour de la signature.
 
 « **Utilisateur actif** » désigne toute personne physique ou morale titulaire, au dernier jour du Mois concerné, d'un abonnement payant en cours de validité au service de l'Application, ou ayant effectué au cours des trente (30) jours précédents une action caractérisée d'usage commercial de l'Application.
 
@@ -215,7 +217,7 @@ La violation de l'une quelconque de ces interdictions constitue un manquement gr
 **12.3 — Conditions d'exercice.** L'exercice du droit d'option est subordonné à la réunion cumulative des conditions suivantes :
 
 - demande écrite formelle du Concessionnaire adressée au Concédant (ou à ses ayants droit, successeurs ou liquidateur), notifiée par lettre recommandée avec accusé de réception ou par tout autre moyen équivalent accepté par les Parties, précisant la date souhaitée de prise d'effet du transfert ;
-- **remboursement intégral, au plafond de remboursement et par versement effectif, de l'ensemble des Fonctionnalités en financement différé existantes à la date de la demande** ; les soldes éteints par l'option de cessation honnête ou par l'extinction progressive après sept ans ne sont pas réputés remboursés au sens du présent alinéa ;
+- **remboursement intégral, au plafond de remboursement et par versement effectif, de l'ensemble des Fonctionnalités en financement différé existantes à la date de la demande** ; les soldes éteints par l'option de cessation de bonne foi ou par l'extinction progressive après sept ans ne sont pas réputés remboursés au sens du présent alinéa ;
 - régularisation intégrale de toute redevance, de tout frais d'infrastructure ou de toute autre somme due au Concédant à la date de la demande.
 
 **12.4 — Absence d'indemnité complémentaire.** La cession intervenant aux termes du présent article est consentie **sans indemnité spécifique** au-delà des redevances, remboursements de fonctionnalités et frais d'infrastructure déjà perçus par le Concédant à la date de l'exercice. Les Parties pourront, d'un commun accord au moment de l'exercice, convenir d'une indemnité complémentaire reflétant les circonstances particulières de la cession ; à défaut d'accord, la cession est réalisée sans indemnité complémentaire et le droit d'option reste exerçable aux conditions du présent article.
@@ -279,7 +281,7 @@ En cas d'atteinte de ce plafond, la redevance de base est servie en priorité et
 
 Les frais d'infrastructure prévus à l'[[#Article 19 — Frais d'infrastructure|Article 19]] ne sont pas inclus dans ce plafonnement et s'y ajoutent.
 
-### Article 17 — Plancher annuel à compter du vingt-quatrième mois
+### Article 17 — Plancher annuel à compter du vingt-cinquième mois
 
 À compter du **premier jour du vingt-cinquième mois** suivant la mise en service commerciale de l'Application, le montant cumulé de la redevance de base versée au Concédant sur toute période de douze mois glissants ne pourra être inférieur à **trois cents euros hors taxes (300 € HT)**.
 
@@ -310,7 +312,7 @@ En complément des redevances prévues aux articles précédents, le Concessionn
 
 ### Article 20 — Modalités de versement
 
-**20.1 — Périodicité trimestrielle.** Les redevances dues au titre des articles précédents et les frais d'infrastructure sont versés par le Concessionnaire au Concédant sur une base **trimestrielle**, au plus tard trente (30) jours après la clôture du Trimestre concerné, par virement bancaire sur le compte communiqué par le Concédant.
+**20.1 — Périodicité trimestrielle.** Les redevances dues au titre des articles précédents et les frais d'infrastructure sont versés par le Concessionnaire au Concédant sur une base **trimestrielle**, au plus tard trente (30) jours à compter de la réception de la facture émise par le Concédant conformément à l'[[#Article 24 — État des encaissements, calcul et facturation|Article 24]], par virement bancaire sur le compte communiqué par le Concédant.
 
 **20.2 — Intérêt de retard.** En cas de retard de paiement non régularisé dans un délai de quinze (15) jours à compter d'une mise en demeure adressée par le Concédant au Concessionnaire, sont dus de plein droit : une indemnité forfaitaire pour frais de recouvrement de quarante euros (40 €) par facture en retard, ainsi qu'un intérêt de retard calculé au taux d'intérêt légal majoré de cinq points.
 
@@ -367,7 +369,7 @@ Les périodes sont notifiées au Concédant par écrit au moins **quatorze (14) 
 - les frais d'infrastructure, avec le nombre d'Utilisateurs actifs retenu et la tranche applicable ;
 - le total hors taxes, la taxe sur la valeur ajoutée le cas échéant, et le total toutes taxes comprises.
 
-**24.3 — Contestation.** Le Concessionnaire dispose d'un délai de quinze (15) jours calendaires à compter de la réception de la facture pour contester par écrit, auprès du Concédant, tout élément du calcul qu'il estimerait erroné. À défaut de contestation dans ce délai, la facture est réputée acceptée. En cas de contestation, les Parties se rapprochent de bonne foi pour résoudre le différend dans les quinze (15) jours, à défaut de quoi la procédure d'arbitrage prévue à l'[[#Article 43 — Loi applicable et juridiction compétente|Article 43]] est applicable.
+**24.3 — Contestation.** Le Concessionnaire dispose d'un délai de quinze (15) jours calendaires à compter de la réception de la facture pour contester par écrit, auprès du Concédant, tout élément du calcul qu'il estimerait erroné. À défaut de contestation dans ce délai, la facture est réputée acceptée. En cas de contestation, les Parties se rapprochent de bonne foi pour résoudre le différend dans les quinze (15) jours, à défaut de quoi les stipulations relatives à la résolution des différends prévues à l'[[#Article 43 — Loi applicable et juridiction compétente|Article 43]] sont applicables.
 
 **24.4 — Simple retard du Concessionnaire.** Un simple retard de transmission de l'état des encaissements par le Concessionnaire, survenant en dehors des périodes d'indisponibilité notifiées au titre de l'[[#Article 23 — Périodes d'indisponibilité des Parties|Article 23]], n'entraîne aucune pénalité automatique. La répétition d'un tel retard au-delà de trois (3) occurrences sur une période de douze mois glissants, non justifiée par des circonstances exceptionnelles, autorise le Concédant à mettre à la charge du Concessionnaire les frais d'audit prévus à l'[[#Article 25 — Droit d'audit|Article 25]] pour l'exercice concerné.
 
@@ -464,29 +466,29 @@ La cessation définitive du Concédant fait l'objet des stipulations particuliè
 
 **33.1 — Cessation volontaire.** Le Concédant peut à tout moment notifier au Concessionnaire, par lettre recommandée avec accusé de réception, sa volonté de cesser son activité de développement et de maintenance de l'Application. Cette notification ne produit effet qu'à l'expiration d'un préavis de **six (6) mois** à compter de sa réception, pendant lequel le Concessionnaire peut exercer son droit d'option de transfert prévu à l'[[#Article 12 — Droit d'option de transfert au bénéfice du Concessionnaire|Article 12]].
 
-À défaut d'exercice effectif du droit d'option à l'issue du préavis et aux conditions de l'[[#Article 12 — Droit d'option de transfert au bénéfice du Concessionnaire|Article 12]], le contrat est résilié de plein droit à la date d'expiration du préavis, sans que le Concédant ne soit plus tenu à aucune obligation de développement ou de maintenance au-delà de cette date. Dans cette hypothèse, le Concédant s'interdit, pendant une durée de **douze (12) mois** à compter de la cessation, d'exploiter ou de concéder à un tiers une application concurrente de l'Application.
+À défaut d'exercice effectif du droit d'option à l'issue du préavis et aux conditions de l'[[#Article 12 — Droit d'option de transfert au bénéfice du Concessionnaire|Article 12]], le contrat est résilié de plein droit à la date d'expiration du préavis, sans que le Concédant ne soit plus tenu à aucune obligation de développement ou de maintenance au-delà de cette date. Dans cette hypothèse, le Concédant s'interdit, pendant une durée de **douze (12) mois** à compter de la cessation, d'exploiter, de développer, de concéder à un tiers ou de participer à l'exploitation d'une application logicielle directement concurrente de l'Application.
 
 **33.2 — Cessation subie.** En cas de cessation définitive subie par le Concédant (décès, incapacité permanente attestée par certificat médical, liquidation judiciaire), le Concessionnaire peut exercer le droit d'option de transfert prévu à l'[[#Article 12 — Droit d'option de transfert au bénéfice du Concessionnaire|Article 12]], sur demande écrite adressée aux ayants droit, successeurs ou liquidateur du Concédant. Ces derniers sont tenus, sous réserve des règles de succession ou de procédure collective applicables, de procéder au transfert aux conditions prévues à l'[[#Article 12 — Droit d'option de transfert au bénéfice du Concessionnaire|Article 12]].
 
 À défaut d'exercice effectif du droit d'option dans un délai de six (6) mois à compter de la notification par les ayants droit, successeurs ou liquidateur au Concessionnaire de la cessation définitive subie, le contrat est résilié de plein droit à cette échéance.
 
-### Article 34 — Cessation honnête et sort des soldes
+### Article 34 — Cessation de bonne foi et sort des soldes
 
-Chaque Fonctionnalité en financement différé peut être assortie, à sa commande et au choix du Concessionnaire, de l'**option cessation honnête**. Lorsque cette option est activée, moyennant le supplément de coefficient prévu à l'[[Annexe 3 - Grille des coefficients et formule|Annexe 3]], le solde non amorti de la Fonctionnalité s'éteint de plein droit en cas de cessation effective et de bonne foi de l'activité du Concessionnaire, et ne peut plus être réclamé par le Concédant.
+Chaque Fonctionnalité en financement différé peut être assortie, à sa commande et au choix du Concessionnaire, de l'**option cessation de bonne foi**. Lorsque cette option est activée, moyennant le supplément de coefficient prévu à l'[[Annexe 3 - Grille des coefficients et formule|Annexe 3]], le solde non amorti de la Fonctionnalité s'éteint de plein droit en cas de cessation effective et de bonne foi de l'activité du Concessionnaire, et ne peut plus être réclamé par le Concédant.
 
-Par dérogation au paragraphe précédent, l'option cessation honnête est **incluse d'office**, sans ajout de coefficient supplémentaire, pour toute Fonctionnalité dont le coût devisé est strictement inférieur à **mille euros hors taxes (1 000 € HT)**.
+Par dérogation au paragraphe précédent, l'option cessation de bonne foi est **incluse d'office**, sans ajout de coefficient supplémentaire, pour toute Fonctionnalité dont le coût devisé est strictement inférieur à **mille euros hors taxes (1 000 € HT)**.
 
-Pour les Fonctionnalités n'ayant pas activé l'option cessation honnête, le solde non amorti à la date de cessation constitue une créance chirographaire du Concédant, qui s'inscrit à la procédure collective éventuellement ouverte ou qui est recouvrable par les voies de droit commun.
+Pour les Fonctionnalités n'ayant pas activé l'option cessation de bonne foi, le solde non amorti à la date de cessation constitue une créance chirographaire du Concédant, qui s'inscrit à la procédure collective éventuellement ouverte ou qui est recouvrable par les voies de droit commun.
 
 La « cessation effective et de bonne foi » suppose l'absence de poursuite, même sous une autre forme, de l'activité d'exploitation de l'Application ou d'une application directement concurrente par le Concessionnaire ou par toute entité dans laquelle il détiendrait un intérêt substantiel.
 
 ### Article 35 — Extinction progressive après sept ans
 
-Si, à l'issue d'un délai de **sept (7) années** à compter de la mise en service d'une Fonctionnalité, son plafond de remboursement n'a pas été intégralement atteint, le solde restant dû au titre de cette Fonctionnalité bascule automatiquement en extinction progressive, à raison de **un vingt-quatrième (1/24)** du solde résiduel par mois calendaire, jusqu'à épuisement complet.
+Si, à l'issue d'un délai de **sept (7) années** à compter de la mise en service d'une Fonctionnalité, son plafond de remboursement n'a pas été intégralement atteint, le solde restant dû au titre de cette Fonctionnalité bascule automatiquement en extinction progressive, à raison de **un vingt-quatrième (1/24)** du solde tel que constaté à la date de bascule en extinction progressive, par mois calendaire, jusqu'à épuisement complet.
 
 Durant cette période d'extinction progressive, la redevance additionnelle applicable au Chiffre d'affaires du Mois concerné continue d'être due dans les mêmes conditions, mais le solde résiduel se réduit mécaniquement chaque mois du montant mensuel d'extinction, qu'un Chiffre d'affaires ait été encaissé ou non. La Fonctionnalité est réputée intégralement soldée à l'échéance des vingt-quatre (24) mois d'extinction progressive.
 
-Cette clause d'extinction progressive est indépendante de l'option cessation honnête prévue à l'[[#Article 34 — Cessation honnête et sort des soldes|Article 34]] et constitue un mécanisme automatique de clôture des Fonctionnalités les plus anciennes.
+Cette clause d'extinction progressive est indépendante de l'option cessation de bonne foi prévue à l'[[#Article 34 — Cessation de bonne foi et sort des soldes|Article 34]] et constitue un mécanisme automatique de clôture des Fonctionnalités les plus anciennes.
 
 ### Article 36 — Retrait des binaires et continuité d'exploitation
 
